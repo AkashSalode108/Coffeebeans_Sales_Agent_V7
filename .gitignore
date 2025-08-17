@@ -1,0 +1,9 @@
+# Python virtual environment
+voice_bot_venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
